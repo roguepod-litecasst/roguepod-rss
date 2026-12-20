@@ -22,7 +22,7 @@
 		<acast:showId>670c223adf4dd6f896322012</acast:showId>
 		<acast:showUrl>roguepod-litecast</acast:showUrl>
 		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc">wbG1Z7+6h9QOi+CR1Dv0uQ==</acast:signature>
-		<acast:settings>FYjHyZbXWHZ7gmX8Pp1rmTHg2/BXqPr07kkpFZ5JfhvEZqggcpunI6E1w81XpUaBscFc3skEQ0jWG4GCmQYJ66w6pH6P/aGd3DnpJN6h/CD4icd8kZVl4HZn12KicA2k</acast:settings>
+		<acast:settings>FYjHyZbXWHZ7gmX8Pp1rmTHg2/BXqPr07kkpFZ5JfhvEZqggcpunI6E1w81XpUaBscFc3skEQ0jWG4GCmQYJ66w6pH6P/aGd3DnpJN6h/CDLlbogSmkBysOcD4Wv/dycZ53xlvyEKRQbCxJaCiRCvjWKRNkoCW5gUIbtYe7fFlA=</acast:settings>
         <acast:network id="670c1f5e60b4b252656ba2d5" slug="roguepod-litecast-670c1f5e60b4b252656ba2d5">RoguePod LiteCast</acast:network>
 		<itunes:type>episodic</itunes:type>
 			<itunes:image href="https://assets.pippa.io/shows/670c223adf4dd6f896322012/1729130174201-972fcc81-73bd-4051-a4e8-0d9c6c14e1fa.jpeg"/>
